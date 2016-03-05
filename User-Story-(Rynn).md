@@ -1,4 +1,4 @@
-Card - As a user I would like be able to perform a legal action that doesn’t go against the rule.
+Card - As a user I would like be able to perform a legal action that doesn’t go against the rule so that I can play the game in a fairy way.
 
 Conversation - We will have an option to hit, stay, double down, split or fold at the right condition.
 
